@@ -5,7 +5,7 @@ This repository contains implementations of fundamental Natural Language Process
 ---
 
 ## 📌 Overview
-These assignments demonstrate core NLP techniques such as text preprocessing, tokenization, sentiment analysis, and more. The goal is to build a strong foundation in NLP using libraries like NLTK and spaCy.
+These notebooks demonstrate core NLP techniques such as text preprocessing, tokenization, sentiment analysis, and more. The goal is to build a strong foundation in NLP using libraries like NLTK and spaCy.
 
 ---
 
@@ -33,13 +33,13 @@ These assignments demonstrate core NLP techniques such as text preprocessing, to
 ## 📂 Project Structure
 
 ```
-CCNLP1.py
-CCNLP2.py
-CCNLP3.py
-CCNLP4.py
-CCNLP5.py
-CCNLP6.py
-CCNLP7.py
+01_Text_Preprocessing.ipynb
+02_Tokenization_Stemming_Lemmatization.ipynb
+03_Ngrams_BoW.ipynb
+04_NER.ipynb
+05_Sentiment_Analysis.ipynb
+06_Text_Summarization.ipynb
+07_Translation.ipynb
 ```
 
 ---
@@ -52,10 +52,8 @@ pip install nltk spacy matplotlib
 python -m spacy download en_core_web_sm
 ```
 
-### 2. Run any file
-```
-python CCNLP1.py
-```
+### 2. Open notebooks
+Use Jupyter Notebook / VS Code and run cells step-by-step.
 
 ---
 
